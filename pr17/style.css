@@ -1,0 +1,96 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background: linear-gradient(135deg, #670e56 0%, #000 100%);
+    color: white;
+}
+.card{
+    width: 100%;
+    max-width: 500px;
+    padding: 30px;
+    border: 3px solid white;
+    border-radius: 18px;
+    background-color: #190025;
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.3);
+}
+.brand{
+    color: #ffa2ed;
+    font-size: 12px;
+}
+h1{
+    margin: 15px 0 5px;
+    font-size: 30px;
+}
+.subtitle{
+    color: #ffa2ed;
+    margin: 0 0 25px;
+}
+.field{
+    margin-bottom: 15px;
+}
+label{
+    display: block;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+input:not([type = 'checkbox']){
+    width: 100%;
+    min-width: 0;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 14px;
+}
+input::placeholder{
+    color: #5e3b67;
+}
+input:focus-visible, button:focus-visible{
+    outline: 1px solid;
+    outline-offset: 2px;
+}
+input:not([type = 'checkbox']).invalid{
+    border-color: #ff0a0a;
+}
+input:not([type = 'checkbox']).valid{
+    border-color: #00ff03;
+}
+input[type = 'checkbox']{
+accent-color: #ffa2ed;
+}
+input[type = 'checkbox'].invalid{
+    accent-color: #aa0042;
+}
+.error{
+    display: block;
+    min-height: 16px;
+    margin-top: 15px;
+    color: #ff0a0a;
+    font-size: 12px;
+}
+.password-raw{
+    position: relative;
+}
+.password-row input{
+    padding-right: 100px;
+}
+.toggle{
+    position: absolute;
+    right: 5px;
+    top: 5px;
+    width: 85px;
+    height: 35px;
+    border: 0;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: #fff;
+}
